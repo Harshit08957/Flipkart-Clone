@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "697866575563",
+    "project_id": "flipkart-clone-8271f",
+    "storage_bucket": "flipkart-clone-8271f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697866575563:android:815f222ade88dd2157454e",
+        "android_client_info": {
+          "package_name": "com.example.flipkartclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQMp2GvgCgJk4UzPBm9idScPOybjuI7us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
