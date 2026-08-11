@@ -1,16 +1,43 @@
-# flipkartclone
+# Flipkart Clone 🛒
 
-A new Flutter project.
+A Flutter-based Flipkart Clone application developed using Flutter and Dart.
 
-## Getting Started
+## 📱 Features
 
-This project is a starting point for a Flutter application.
+- Product listing
+- Product search
+- Product details
+- Cart functionality
+- API integration
+- Razorpay payment integration
+- Responsive Flutter UI
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter
+- Dart
+- REST API
+- HTTP Package
+- Razorpay Payment Gateway
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🌐 API
+
+This project uses DummyJSON API for fetching product data.
+
+API:
+https://dummyjson.com/products
+
+## 💳 Payment Integration
+
+Razorpay payment gateway is integrated into the application to provide a secure online payment experience during checkout.
+
+## 📂 Project Structure
+
+```text
+lib/
+├── main.dart
+├── home_page.dart
+├── shop_page.dart
+└── ...
+
+
